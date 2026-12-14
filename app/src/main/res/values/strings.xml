@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">ViewME</string>
+
+    <string name="permission_title">Your photos and videos</string>
+    <string name="permission_body">ViewME shows the photos and videos on this device. Nothing leaves the device.</string>
+    <string name="permission_denied">ViewME can\'t show anything without access to your photos and videos.</string>
+    <string name="permission_allow">Allow access</string>
+    <string name="permission_settings">Open settings</string>
+    <string name="partial_access">ViewME can see only the photos and videos you picked.</string>
+    <string name="partial_change">Change</string>
+
+    <string name="tab_dates">Dates</string>
+    <string name="tab_folders">Folders</string>
+    <string name="filter_all">All</string>
+    <string name="filter_photos">Photos</string>
+    <string name="filter_videos">Videos</string>
+    <string name="refresh">Rescan</string>
+    <string name="back">Back</string>
+    <string name="video">Video</string>
+
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="root_folder">Internal storage</string>
+
+    <plurals name="photo_count">
+        <item quantity="one">%d photo</item>
+        <item quantity="other">%d photos</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d videos</item>
+    </plurals>
+    <string name="count_join" translatable="false">%1$s · %2$s</string>
+
+    <string name="empty_title">No photos or videos</string>
+    <string name="empty_body">Photos and videos saved on this device show up here.</string>
+    <string name="empty_photos">No photos</string>
+    <string name="empty_videos">No videos</string>
+    <string name="empty_filter_body">Choose All to see everything.</string>
+
+    <string name="settings">Settings</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">Follow the device</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_viewme" translatable="false">ViewME</string>
+    <string name="settings_language">Language</string>
+    <string name="language_system">Device language</string>
+    <string name="settings_about">About</string>
+    <string name="version">Version %1$s</string>
+    <string name="about_offline">Everything stays on this device: no account, no internet.</string>
+
+    <string name="info">Info</string>
+    <string name="share">Share</string>
+    <string name="delete">Delete</string>
+    <string name="moved_to_trash">Moved to trash</string>
+    <string name="undo">Undo</string>
+    <string name="cant_open">This file can\'t be opened.</string>
+    <string name="edit">Edit</string>
+    <string name="close">Close</string>
+    <string name="save_copy">Save copy</string>
+    <string name="rotate_left">Turn left</string>
+    <string name="rotate_right">Turn right</string>
+    <string name="flip_horizontal">Flip left to right</string>
+    <string name="flip_vertical">Flip top to bottom</string>
+    <string name="crop_none">No crop</string>
+    <string name="crop_free">Crop</string>
+    <string name="crop_wide" translatable="false">16:9</string>
+    <string name="crop_tall" translatable="false">9:16</string>
+    <string name="crop_square" translatable="false">1:1</string>
+    <string name="discard_title">Discard your changes?</string>
+    <string name="discard">Discard</string>
+    <string name="keep_editing">Keep editing</string>
+    <string name="saved_copy">Saved as %1$s</string>
+    <string name="save_failed">Couldn\'t save the copy.</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="back_10">Back 10 seconds</string>
+    <string name="forward_10">Forward 10 seconds</string>
+    <string name="save_frame">Save this frame as a photo</string>
+    <string name="frame_saved">Saved %1$s in Pictures/%2$s</string>
+    <string name="frame_failed">Couldn\'t save the frame.</string>
+    <string name="rotate_landscape">Turn to landscape</string>
+    <string name="rotate_free">Rotate with the device</string>
+    <string name="info_name">Name</string>
+    <string name="info_date">Date</string>
+    <string name="info_folder">Folder</string>
+    <string name="info_dimensions">Dimensions</string>
+    <string name="info_dimensions_value" translatable="false">%1$d × %2$d (%3$.1f MP)</string>
+    <string name="info_length">Length</string>
+    <string name="info_size">File size</string>
+    <string name="info_type">Type</string>
+</resources>

@@ -1,0 +1,23 @@
+.gradle/
+build/
+app/build/
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# build output and keys
+node_modules/
+dist/
+release/
+target/
+out/
+publish/
+staging/
+third_party/
+bin/
+obj/
+keys/
+__pycache__/
+.venv/
+TestResults/

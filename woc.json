@@ -1,0 +1,10 @@
+{
+  "name": "ViewME for Android",
+  "tagline": "The photo and video viewer, on Android.",
+  "platform": "Android",
+  "stack": "Kotlin, Jetpack Compose, Media3",
+  "licence": "MIT",
+  "beta": false,
+  "group": null,
+  "site": "https://github.com/Web-Of-Code"
+}
